@@ -30,34 +30,34 @@ api = "0.7"
     name = "BPL_DATADOG_DISABLED"
 
   [[metadata.dependencies]]
-    checksum = "sha256:86c97c1348277bb024f6185c4fd15a5567c50ab648f88277dffc429adb4bf927"
-    cpe = "cpe:2.3:a:datadoghq:java-agent:1.68.1:*:*:*:*:*:*:*"
+    checksum = "sha256:3c01832355c8017115ce29efe17f8cd93bdab8895a0ef8d9efc1fd89825dbd2f"
+    cpe = "cpe:2.3:a:datadoghq:java-agent:1.69.0:*:*:*:*:*:*:*"
     id = "datadog-agent-java"
     name = "Datadog Java Agent"
-    purl = "pkg:generic/datadog-java-agent@1.68.1"
-    sha256 = "86c97c1348277bb024f6185c4fd15a5567c50ab648f88277dffc429adb4bf927"
-    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.68.1/dd-java-agent-1.68.1-sources.jar"
-    source-checksum = "sha256:49999a6f2fd628d0f0085755ff2815ccc9855763aa30f3b89aef5424bbbc2998"
+    purl = "pkg:generic/datadog-java-agent@1.69.0"
+    sha256 = "3c01832355c8017115ce29efe17f8cd93bdab8895a0ef8d9efc1fd89825dbd2f"
+    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.0/dd-java-agent-1.69.0-sources.jar"
+    source-checksum = "sha256:c7bdefbf1ef7d1f2c0284f30b340a5817e6c1b24d3d2c0094b94b0f00f6dd827"
     stacks = ["*"]
-    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.68.1/dd-java-agent-1.68.1.jar"
-    version = "1.68.1"
+    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.0/dd-java-agent-1.69.0.jar"
+    version = "1.69.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
       uri = "https://github.com/DataDog/dd-trace-java/blob/master/LICENSE"
 
   [[metadata.dependencies]]
-    checksum = "sha256:9fc02a3b7b7773be8c192f4b2eb10fd931f5ea52dc6e717e74edaa4a7ca54bb2"
-    cpe = "cpe:2.3:a:datadoghq:java-agent:1.68.2:*:*:*:*:*:*:*"
+    checksum = "sha256:07416b4005ce560893561b6a03d97f0674a8c7e721ecb517e2baeae60e85f673"
+    cpe = "cpe:2.3:a:datadoghq:java-agent:1.69.1:*:*:*:*:*:*:*"
     id = "datadog-agent-java"
     name = "Datadog Java Agent"
-    purl = "pkg:generic/datadog-java-agent@1.68.2"
-    sha256 = "9fc02a3b7b7773be8c192f4b2eb10fd931f5ea52dc6e717e74edaa4a7ca54bb2"
-    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.68.2/dd-java-agent-1.68.2-sources.jar"
-    source-checksum = "sha256:c4bf43347d4875644bebb96566056a66ba6538e6c115ed7c5056463631377815"
+    purl = "pkg:generic/datadog-java-agent@1.69.1"
+    sha256 = "07416b4005ce560893561b6a03d97f0674a8c7e721ecb517e2baeae60e85f673"
+    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.1/dd-java-agent-1.69.1-sources.jar"
+    source-checksum = "sha256:d7f4216dde5eb35d55f385d82898205501bfb46697f3b5974d5bfc356065bd1d"
     stacks = ["*"]
-    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.68.2/dd-java-agent-1.68.2.jar"
-    version = "1.68.2"
+    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.1/dd-java-agent-1.69.1.jar"
+    version = "1.69.1"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
