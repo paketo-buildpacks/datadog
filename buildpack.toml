@@ -30,23 +30,6 @@ api = "0.7"
     name = "BPL_DATADOG_DISABLED"
 
   [[metadata.dependencies]]
-    checksum = "sha256:3c01832355c8017115ce29efe17f8cd93bdab8895a0ef8d9efc1fd89825dbd2f"
-    cpe = "cpe:2.3:a:datadoghq:java-agent:1.69.0:*:*:*:*:*:*:*"
-    id = "datadog-agent-java"
-    name = "Datadog Java Agent"
-    purl = "pkg:generic/datadog-java-agent@1.69.0"
-    sha256 = "3c01832355c8017115ce29efe17f8cd93bdab8895a0ef8d9efc1fd89825dbd2f"
-    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.0/dd-java-agent-1.69.0-sources.jar"
-    source-checksum = "sha256:c7bdefbf1ef7d1f2c0284f30b340a5817e6c1b24d3d2c0094b94b0f00f6dd827"
-    stacks = ["*"]
-    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.0/dd-java-agent-1.69.0.jar"
-    version = "1.69.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/DataDog/dd-trace-java/blob/master/LICENSE"
-
-  [[metadata.dependencies]]
     checksum = "sha256:07416b4005ce560893561b6a03d97f0674a8c7e721ecb517e2baeae60e85f673"
     cpe = "cpe:2.3:a:datadoghq:java-agent:1.69.1:*:*:*:*:*:*:*"
     id = "datadog-agent-java"
@@ -58,6 +41,23 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.1/dd-java-agent-1.69.1.jar"
     version = "1.69.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/DataDog/dd-trace-java/blob/master/LICENSE"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:b9d5b62b74fc9cbbd9234fb9a1d1d6d7dade209349794d267d74d865a0774bb3"
+    cpe = "cpe:2.3:a:datadoghq:java-agent:1.70.0:*:*:*:*:*:*:*"
+    id = "datadog-agent-java"
+    name = "Datadog Java Agent"
+    purl = "pkg:generic/datadog-java-agent@1.70.0"
+    sha256 = "b9d5b62b74fc9cbbd9234fb9a1d1d6d7dade209349794d267d74d865a0774bb3"
+    source = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.70.0/dd-java-agent-1.70.0-sources.jar"
+    source-checksum = "sha256:bdfa1a6eb9f9c6473d9cadca9c5914b076b8dd501f60762672d7c5531776614f"
+    stacks = ["*"]
+    uri = "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.70.0/dd-java-agent-1.70.0.jar"
+    version = "1.70.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
